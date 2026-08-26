@@ -2,6 +2,9 @@
   "name": "portfolio-email-backend",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
     "nodemailer": "^7.0.6"
   }
