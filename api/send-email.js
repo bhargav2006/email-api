@@ -1,6 +1,6 @@
 const nodemailer = require("nodemailer");
 
-const ALLOWED_ORIGIN = "https://bhargav2006.github.io";
+const ALLOWED_ORIGIN = "*";
 
 module.exports = async (req, res) => {
   // --------------------------------------------------
